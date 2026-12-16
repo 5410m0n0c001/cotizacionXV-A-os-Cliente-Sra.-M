@@ -528,6 +528,8 @@
             .include-img-container.is-short iframe { position:absolute !important; top:50% !important; left:50% !important; transform:translate(-50%,-50%) !important; height:320px !important; width:569px !important; border:0 !important; display:block !important; max-width:none !important; }
         }
         @media print { .triptico-horizontal, .is-short-video-box, .is-video { display:none !important; } }
+        .include-img-container.is-short-video-box:not(.is-short) { height:auto !important; aspect-ratio:16/9 !important; position:relative; overflow:hidden; background:#000; }
+        .is-short-video-box:not(.is-short) iframe { position:absolute; inset:0; width:100% !important; height:100% !important; border:0; }
         .legal-impi { font-size:.72rem; color:var(--gray-text); margin-top:4px; }
     </style>
     <script>
@@ -732,8 +734,8 @@
                         </tr>
                         <tr style="background:var(--soft-pink);"><td colspan="5"><strong>CORTESÍAS INCLUIDAS</strong></td></tr>
                         <tr>
-                            <td><strong>Mesa de dulces</strong></td>
-                            <td>Montaje de mesa de dulces en la paleta del evento.</td>
+                            <td><strong>Mesa para dulces</strong></td>
+                            <td>Incluye solo la mesa montada y decorada para colocar los dulces; los dulces no están incluidos.</td>
                             <td class="align-center">1</td>
                             <td class="align-right">Cortesía</td>
                             <td class="align-right">Cortesía</td>
@@ -918,14 +920,14 @@
             <div class="gallery-block-title reveal reveal-left">4 · Personal de Servicio</div>
             <div class="includes-grid">
                 <div class="reveal reveal-left"><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="meseros.webp" alt="10 Meseros"></div><div class="include-content"><h4><i class="fas fa-people-group"></i> 10 Meseros</h4><p>Atención de las mesas durante todo el evento.</p></div></div></div>
-                <div class="reveal "><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="capitan.webp" alt="Capitán de Meseros"></div><div class="include-content"><h4><i class="fas fa-user-shield"></i> Capitán de Meseros</h4><p>Supervisión y coordinación del servicio.</p></div></div></div>
+                <div class="reveal "><div class="include-item"><div class="include-img-container is-figura"><img class="include-img figura" loading="lazy" decoding="async" src="capitan.webp" alt="Capitán de Meseros"></div><div class="include-content"><h4><i class="fas fa-user-shield"></i> Capitán de Meseros</h4><p>Supervisión y coordinación del servicio.</p></div></div></div>
                 <div class="reveal reveal-zoom"><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="hostess.webp" alt="2 Hostess"></div><div class="include-content"><h4><i class="fas fa-clipboard-user"></i> 2 Hostess</h4><p>Recepción y atención de los invitados.</p></div></div></div>
                 <div class="reveal reveal-right"><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="coordinacion_servicio.webp" alt="Coordinador del Evento"></div><div class="include-content"><h4><i class="fas fa-headset"></i> Coordinador del Evento</h4><p>Coordinación general el día de la celebración.</p></div></div></div>
             </div>
 
             <div class="gallery-block-title reveal reveal-left">5 · Audio, Iluminación y Animación</div>
             <div class="includes-grid">
-                <div class="reveal reveal-left"><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="dj_mampara_cabina.webp" alt="Audio, Iluminación y 2 Pantallas"></div><div class="include-content"><h4><i class="fas fa-music"></i> Audio, Iluminación y 2 Pantallas</h4><p>Audio e iluminación profesional, 2 pantallas y torres iluminadas.</p></div></div></div>
+                <div class="reveal reveal-left"><div class="include-item"><div class="include-img-container is-short-video-box" data-video="nSZZaVhwTOU" data-inicio="124" data-fin="127"></div><div class="include-content"><h4><i class="fas fa-music"></i> Audio, Iluminación y 2 Pantallas<span class="badge-video"><i class="fas fa-play"></i> Video</span></h4><p>Audio e iluminación profesional, 2 pantallas y torres iluminadas.</p></div></div></div>
                 <div class="reveal "><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="amenidades_pista.webp" alt="Kit de Animación"></div><div class="include-content"><h4><i class="fas fa-wand-magic-sparkles"></i> Kit de Animación</h4><p>Artículos de animación para encender la pista.</p></div></div></div>
                 <div class="reveal reveal-zoom"><div class="include-item"><div class="include-img-container is-short is-short-video-box" data-video="AjOVYnYQ6cQ" data-inicio="225"></div><div class="include-content"><h4><i class="fas fa-robot"></i> Robot LED<span class="badge-video"><i class="fas fa-play"></i> Video</span></h4><p>Personaje con iluminación LED en la pista.</p></div></div></div>
                 <div class="reveal reveal-right"><div class="include-item"><div class="include-img-container is-figura"><img class="include-img figura" loading="lazy" decoding="async" src="show_cabezones_real.webp" alt="Show de Cabezones"></div><div class="include-content"><h4><i class="fas fa-masks-theater"></i> Show de Cabezones</h4><p>Show de cabezones para la fiesta.</p></div></div></div>
@@ -934,7 +936,7 @@
 
             <div class="gallery-block-title reveal reveal-left">6 · Cortesías Incluidas</div>
             <div class="includes-grid">
-                <div class="reveal reveal-left"><div class="include-item"><div class="include-img-container img-pendiente"><i class="fas fa-camera"></i><span>foto pendiente · mesa de dulces</span></div><div class="include-content"><h4><i class="fas fa-gift"></i> Mesa de dulces<span class="badge-cortesia">Cortesía</span></h4><p>Montaje de mesa de dulces en la paleta del evento.</p></div></div></div>
+                <div class="reveal reveal-left"><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="mesa_dulces.webp" alt="Mesa para dulces"></div><div class="include-content"><h4><i class="fas fa-gift"></i> Mesa para dulces<span class="badge-cortesia">Cortesía</span></h4><p>Incluye solo la mesa montada y decorada para colocar los dulces; los dulces no están incluidos. Imagen ilustrativa.</p></div></div></div>
                 <div class="reveal "><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="mesa_pastel.webp" alt="Mesa de pastel"></div><div class="include-content"><h4><i class="fas fa-gift"></i> Mesa de pastel<span class="badge-cortesia">Cortesía</span></h4><p>Mesa montada para la presentación del pastel.</p></div></div></div>
                 <div class="reveal reveal-zoom"><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="mesa_regalos.jpeg" alt="Mesa de regalos"></div><div class="include-content"><h4><i class="fas fa-gift"></i> Mesa de regalos<span class="badge-cortesia">Cortesía</span></h4><p>Mesa dispuesta para recibir los regalos de los invitados.</p></div></div></div>
                 <div class="reveal reveal-right"><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="pirotecnia_fria_chisperos.webp" alt="6 chisperos"></div><div class="include-content"><h4><i class="fas fa-gift"></i> 6 chisperos<span class="badge-cortesia">Cortesía</span></h4><p>Chisperos de pirotecnia en frío para la pista.</p></div></div></div>
@@ -1601,18 +1603,41 @@
     </script>
 <script>
 (function(){
+    var segmentos = new Map();
+    window.addEventListener('message', function(ev){
+        if (typeof ev.data !== 'string' || ev.data.indexOf('infoDelivery') < 0 && ev.data.indexOf('onStateChange') < 0) return;
+        var d; try { d = JSON.parse(ev.data); } catch(e) { return; }
+        var seg = null;
+        segmentos.forEach(function(s){ if (s.ifr.contentWindow === ev.source) seg = s; });
+        if (!seg) return;
+        var info = d.info || {};
+        var ct = typeof info.currentTime === 'number' ? info.currentTime : null;
+        var ended = (d.event === 'onStateChange' && d.info === 0) || info.playerState === 0;
+        if (ended || (ct !== null && (ct >= seg.fin || ct < seg.inicio - 1))) {
+            seg.ifr.contentWindow.postMessage(JSON.stringify({event:'command',func:'seekTo',args:[seg.inicio,true]}), '*');
+            seg.ifr.contentWindow.postMessage(JSON.stringify({event:'command',func:'playVideo',args:[]}), '*');
+        }
+    });
     function montaVideo(c, tit){
         if (c.querySelector('iframe')) return;
         var vId = c.getAttribute('data-video'); if (!vId) return;
         var ini = c.getAttribute('data-inicio') ? Math.floor(parseFloat(c.getAttribute('data-inicio'))) : 0;
+        var fin = c.getAttribute('data-fin') ? Math.floor(parseFloat(c.getAttribute('data-fin'))) : 0;
+        var esSegmento = fin > ini;
         var ifr = document.createElement('iframe');
-        ifr.src = 'https://www.youtube.com/embed/' + vId + '?autoplay=1&mute=1&controls=0&showinfo=0&rel=0&playsinline=1&loop=1&playlist=' + vId + (ini ? '&start=' + ini : '');
+        var params = '?autoplay=1&mute=1&controls=0&showinfo=0&rel=0&playsinline=1&enablejsapi=1&origin=' + encodeURIComponent(location.origin);
+        params += esSegmento ? ('&start=' + ini + '&end=' + fin) : ('&loop=1&playlist=' + vId + (ini ? '&start=' + ini : ''));
+        ifr.src = 'https://www.youtube.com/embed/' + vId + params;
         ifr.title = tit;
         ifr.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
         ifr.setAttribute('allowfullscreen', ''); ifr.style.border = '0';
         c.appendChild(ifr);
+        if (esSegmento) {
+            segmentos.set(c, { ifr: ifr, inicio: ini, fin: fin });
+            ifr.addEventListener('load', function(){ ifr.contentWindow.postMessage(JSON.stringify({event:'listening', id: vId}), '*'); });
+        }
     }
-    function desmontaVideo(c){ var ifr = c.querySelector('iframe'); if (ifr) ifr.remove(); }
+    function desmontaVideo(c){ var ifr = c.querySelector('iframe'); if (ifr) ifr.remove(); segmentos.delete(c); }
     var cajas = Array.from(document.querySelectorAll('.is-short-video-box'));
     cajas.forEach(function(c){
         var vId = c.getAttribute('data-video'); if (!vId) return;
