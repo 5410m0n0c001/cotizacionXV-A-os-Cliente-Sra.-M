@@ -517,6 +517,17 @@
         .xv-link { text-align:center; margin:18px 0 6px; }
         .xv-link a { display:inline-block; border:1.5px solid var(--gold-accent); color:var(--primary-dark); padding:10px 22px; border-radius:30px; text-decoration:none; font-weight:600; font-size:.9rem; }
         @media print { .vp-web, .inv-web, .xv-link { display:none !important; } }
+        .include-img-container.is-vcover video { object-fit:cover !important; }
+        .triptico-horizontal { display:flex; gap:2px; width:100%; border-radius:18px; overflow:hidden; background:#000; box-shadow:0 12px 30px rgba(0,0,0,.15); }
+        .triptico-horizontal .triptico-panel { flex:1 1 0; aspect-ratio:9/16; min-width:0; }
+        .triptico-horizontal video { width:100% !important; height:100% !important; object-fit:cover !important; display:block !important; }
+        .include-img-container.is-short { height:300px; background:#000; position:relative; overflow:hidden; }
+        .include-img-container.is-short iframe { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); height:300px !important; width:534px !important; border:0 !important; display:block !important; max-width:none !important; }
+        @media (max-width:768px) {
+            .include-img-container.is-short { height:320px !important; width:100% !important; position:relative !important; overflow:hidden !important; aspect-ratio:auto !important; }
+            .include-img-container.is-short iframe { position:absolute !important; top:50% !important; left:50% !important; transform:translate(-50%,-50%) !important; height:320px !important; width:569px !important; border:0 !important; display:block !important; max-width:none !important; }
+        }
+        @media print { .triptico-horizontal, .is-short-video-box, .is-video { display:none !important; } }
         .legal-impi { font-size:.72rem; color:var(--gray-text); margin-top:4px; }
     </style>
     <script>
@@ -629,7 +640,7 @@
                             <td class="align-right">$6,500.00</td>
                         </tr>
                         <tr>
-                            <td><strong>Carpa</strong></td>
+                            <td><img class="tbl-thumb" src="carpa_telares.webp" alt="Carpa" loading="lazy"><strong>Carpa</strong></td>
                             <td>Cubre las 22 mesas, la pista de baile y la mesa principal.</td>
                             <td class="align-center">1</td>
                             <td class="align-right">$22,500.00</td>
@@ -881,7 +892,7 @@
             <div class="includes-grid">
                 <div class="reveal reveal-left"><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="ref_familia_03.webp" alt="Mesas Redondas con Sillas Tiffany"></div><div class="include-content"><h4><i class="fas fa-chair"></i> Mesas Redondas con Sillas Tiffany</h4><p>22 mesas con sillas Tiffany vestidas, mantelería combinada en blanco, negro y dorado, plato base dorado y servilletas en la paleta. Imagen de referencia de la familia.</p></div></div></div>
                 <div class="reveal "><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="presidente_pista_baile.webp" alt="Pista de Baile 6 × 6 m"></div><div class="include-content"><h4><i class="fas fa-shoe-prints"></i> Pista de Baile 6 × 6 m</h4><p>Pista de baile de 6 × 6 metros al centro de la celebración.</p></div></div></div>
-                <div class="reveal reveal-zoom"><div class="include-item"><div class="include-img-container img-pendiente"><i class="fas fa-camera"></i><span>foto pendiente · carpa</span></div><div class="include-content"><h4><i class="fas fa-campground"></i> Carpa</h4><p>Cubre las 22 mesas, la pista de baile y la mesa principal.</p></div></div></div>
+                <div class="reveal reveal-zoom"><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="carpa_telares.webp" alt="Carpa con Telares"></div><div class="include-content"><h4><i class="fas fa-campground"></i> Carpa con Telares</h4><p>Carpa que cubre las 22 mesas, la pista de baile y la mesa principal, vestida por dentro con telares. Imagen ilustrativa.</p></div></div></div>
                 <div class="reveal reveal-right"><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="ref_familia_09.webp" alt="Mesa Principal con Back Decorado"></div><div class="include-content"><h4><i class="fas fa-crown"></i> Mesa Principal con Back Decorado</h4><p>Mesa de honor de la quinceañera con back de cortinas negras y doradas cruzadas. Imagen de referencia de la familia.</p></div></div></div>
                 <div class="reveal reveal-left"><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="letras_gigantes_iluminadas.webp" alt="Letras Gigantes «MIRANDA»"></div><div class="include-content"><h4><i class="fas fa-font"></i> Letras Gigantes «MIRANDA»</h4><p>7 letras gigantes para la foto del recuerdo.</p></div></div></div>
                 <div class="reveal "><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="vajilla.webp" alt="Vajilla"></div><div class="include-content"><h4><i class="fas fa-utensils"></i> Vajilla</h4><p>Vajilla completa para el servicio del banquete.</p></div></div></div>
@@ -916,8 +927,8 @@
             <div class="includes-grid">
                 <div class="reveal reveal-left"><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="dj_mampara_cabina.webp" alt="Audio, Iluminación y 2 Pantallas"></div><div class="include-content"><h4><i class="fas fa-music"></i> Audio, Iluminación y 2 Pantallas</h4><p>Audio e iluminación profesional, 2 pantallas y torres iluminadas.</p></div></div></div>
                 <div class="reveal "><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="amenidades_pista.webp" alt="Kit de Animación"></div><div class="include-content"><h4><i class="fas fa-wand-magic-sparkles"></i> Kit de Animación</h4><p>Artículos de animación para encender la pista.</p></div></div></div>
-                <div class="reveal reveal-zoom"><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="robot_leds.webp" alt="Robot LED"></div><div class="include-content"><h4><i class="fas fa-robot"></i> Robot LED</h4><p>Personaje con iluminación LED en la pista.</p></div></div></div>
-                <div class="reveal reveal-right"><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="show_cabezones_real.webp" alt="Show de Cabezones"></div><div class="include-content"><h4><i class="fas fa-masks-theater"></i> Show de Cabezones</h4><p>Show de cabezones para la fiesta.</p></div></div></div>
+                <div class="reveal reveal-zoom"><div class="include-item"><div class="include-img-container is-short is-short-video-box" data-video="AjOVYnYQ6cQ" data-inicio="225"></div><div class="include-content"><h4><i class="fas fa-robot"></i> Robot LED<span class="badge-video"><i class="fas fa-play"></i> Video</span></h4><p>Personaje con iluminación LED en la pista.</p></div></div></div>
+                <div class="reveal reveal-right"><div class="include-item"><div class="include-img-container is-figura"><img class="include-img figura" loading="lazy" decoding="async" src="show_cabezones_real.webp" alt="Show de Cabezones"></div><div class="include-content"><h4><i class="fas fa-masks-theater"></i> Show de Cabezones</h4><p>Show de cabezones para la fiesta.</p></div></div></div>
                 <div class="reveal reveal-left"><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="pirotecnia_fria_chisperos.webp" alt="Chisperos"></div><div class="include-content"><h4><i class="fas fa-fire"></i> Chisperos</h4><p>Pirotecnia en frío para los momentos especiales.</p></div></div></div>
             </div>
 
@@ -927,7 +938,7 @@
                 <div class="reveal "><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="mesa_pastel.webp" alt="Mesa de pastel"></div><div class="include-content"><h4><i class="fas fa-gift"></i> Mesa de pastel<span class="badge-cortesia">Cortesía</span></h4><p>Mesa montada para la presentación del pastel.</p></div></div></div>
                 <div class="reveal reveal-zoom"><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="mesa_regalos.jpeg" alt="Mesa de regalos"></div><div class="include-content"><h4><i class="fas fa-gift"></i> Mesa de regalos<span class="badge-cortesia">Cortesía</span></h4><p>Mesa dispuesta para recibir los regalos de los invitados.</p></div></div></div>
                 <div class="reveal reveal-right"><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="pirotecnia_fria_chisperos.webp" alt="6 chisperos"></div><div class="include-content"><h4><i class="fas fa-gift"></i> 6 chisperos<span class="badge-cortesia">Cortesía</span></h4><p>Chisperos de pirotecnia en frío para la pista.</p></div></div></div>
-                <div class="reveal reveal-left"><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="alfombra_roja.webp" alt="Alfombra"></div><div class="include-content"><h4><i class="fas fa-gift"></i> Alfombra<span class="badge-cortesia">Cortesía</span></h4><p>Alfombra para la entrada de la quinceañera.</p></div></div></div>
+                <div class="reveal reveal-left"><div class="include-item"><div class="include-img-container is-short is-short-video-box" data-video="xNc85w8ZOCk" data-inicio="123"></div><div class="include-content"><h4><i class="fas fa-gift"></i> Alfombra<span class="badge-cortesia">Cortesía</span><span class="badge-video"><i class="fas fa-play"></i> Video</span></h4><p>Alfombra para la entrada de la quinceañera.</p></div></div></div>
                 <div class="reveal "><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="corazon_rojo_iluminado.webp" alt="Letras «XV» y corazón"></div><div class="include-content"><h4><i class="fas fa-gift"></i> Letras «XV» y corazón<span class="badge-cortesia">Cortesía</span></h4><p>Letras gigantes «XV» y corazón iluminado.</p></div></div></div>
             </div>
 
@@ -962,17 +973,26 @@
                 <h3 class="section-title reveal reveal-left"><i class="fas fa-plus-circle"></i> Complementos Disponibles</h3>
                 <p class="calc-hint">Servicios opcionales que pueden sumarse a su celebración. Se cotizan por separado según su elección.</p>
             </div>
-            <div class="gallery-block-title reveal reveal-left">7 · Complementos a Cotizar</div>
+            <div class="gallery-block-title reveal reveal-left">7 · Música en Vivo <span class="badge-cotizar">A cotizar</span> <span class="badge-video"><i class="fas fa-play"></i> Video</span></div>
+            <div class="reveal" style="margin-bottom:34px;">
+                <div class="triptico-horizontal">
+                    <div class="triptico-panel"><video preload="none" muted loop playsinline webkit-playsinline poster="musica_vivo_banda_poster.webp"><source src="musica_vivo_banda.mp4" type="video/mp4"></video></div>
+                    <div class="triptico-panel"><video preload="none" muted loop playsinline webkit-playsinline poster="musica_vivo_chinelos_poster.webp"><source src="musica_vivo_chinelos.mp4" type="video/mp4"></video></div>
+                    <div class="triptico-panel"><video preload="none" muted loop playsinline webkit-playsinline poster="musica_vivo_saxofonista_poster.webp"><source src="musica_vivo_saxofonista.mp4" type="video/mp4"></video></div>
+                </div>
+                <div style="text-align:center; margin-top:14px;">
+                    <h4 style="font-size:1.1rem; margin-bottom:6px; color:var(--primary-dark); font-family:var(--font-serif);"><i class="fas fa-guitar" style="color:var(--primary-pink); margin-right:8px;"></i> Grupo, Banda o Norteño · Chinelos · Saxofonista</h4>
+                    <p style="font-size:0.9rem; color:var(--gray-text); max-width:640px; margin:0 auto;">Música en vivo para amenizar la fiesta: banda o norteño, comparsa de chinelos para una entrada tradicional de Morelos y saxofón en vivo para los momentos especiales.</p>
+                </div>
+            </div>
+            <div class="gallery-block-title reveal reveal-left">8 · Más Complementos a Cotizar</div>
             <div class="includes-grid">
-                <div class="reveal reveal-left"><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="mesa_pastel.webp" alt="Pastel de XV Años"></div><div class="include-content"><h4><i class="fas fa-cake-candles"></i> Pastel de XV Años<span class="badge-cotizar">A cotizar</span></h4><p>Pastel sobre diseño, a la medida del número de invitados y la paleta del evento.</p></div></div></div>
+                <div class="reveal reveal-left"><div class="include-item"><div class="include-img-container is-video is-vcover"><video class="include-video" preload="none" muted loop playsinline webkit-playsinline poster="mesa_pastel.webp"><source src="video_pastel.mp4" type="video/mp4"></video></div><div class="include-content"><h4><i class="fas fa-cake-candles"></i> Pastel de XV Años<span class="badge-cotizar">A cotizar</span><span class="badge-video"><i class="fas fa-play"></i> Video</span></h4><p>Pastel sobre diseño, a la medida del número de invitados y la paleta del evento.</p></div></div></div>
                 <div class="reveal "><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="limusinas.webp" alt="Limusinas"></div><div class="include-content"><h4><i class="fas fa-car-side"></i> Limusinas<span class="badge-cotizar">A cotizar</span></h4><p>Traslado de la quinceañera en limusina para su llegada.</p></div></div></div>
                 <div class="reveal reveal-zoom"><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="cabina_inflable_fotos.webp" alt="Cabinas de Fotos"></div><div class="include-content"><h4><i class="fas fa-camera-retro"></i> Cabinas de Fotos<span class="badge-cotizar">A cotizar</span></h4><p>Cabina 360° o cabina inflable de fotos para los invitados.</p></div></div></div>
-                <div class="reveal reveal-right"><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="musica_vivo_banda_poster.webp" alt="Grupo, Banda o Norteño"></div><div class="include-content"><h4><i class="fas fa-drum"></i> Grupo, Banda o Norteño<span class="badge-cotizar">A cotizar</span></h4><p>Música en vivo para amenizar la fiesta.</p></div></div></div>
-                <div class="reveal reveal-left"><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="musica_vivo_chinelos_poster.webp" alt="Chinelos"></div><div class="include-content"><h4><i class="fas fa-masks-theater"></i> Chinelos<span class="badge-cotizar">A cotizar</span></h4><p>Comparsa de chinelos con banda para una entrada tradicional de Morelos.</p></div></div></div>
-                <div class="reveal "><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="saxofonista_boda.jpg" alt="Saxofonista"></div><div class="include-content"><h4><i class="fas fa-music"></i> Saxofonista<span class="badge-cotizar">A cotizar</span></h4><p>Saxofón en vivo para la recepción o momentos especiales.</p></div></div></div>
-                <div class="reveal reveal-zoom"><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="show_men.webp" alt="Animador"></div><div class="include-content"><h4><i class="fas fa-microphone"></i> Animador<span class="badge-cotizar">A cotizar</span></h4><p>Animación profesional de pista.</p></div></div></div>
-                <div class="reveal reveal-right"><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="merchandising_store_1.webp" alt="Merch Store"></div><div class="include-content"><h4><i class="fas fa-shirt"></i> Merch Store<span class="badge-cotizar">A cotizar</span></h4><p>Estación de artículos personalizados (playeras, gorras, tazas) para que los invitados se lleven un recuerdo único.</p></div></div></div>
-                <div class="reveal reveal-left"><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="magazine_cover_booth_2.webp" alt="Magazine Cover Photo Booth"></div><div class="include-content"><h4><i class="fas fa-book-open"></i> Magazine Cover Photo Booth<span class="badge-cotizar">A cotizar</span></h4><p>Cabina que convierte la foto de cada invitado en la portada de una revista al instante, con recuerdo impreso.</p></div></div></div>
+                <div class="reveal reveal-right"><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="show_men.webp" alt="Animador"></div><div class="include-content"><h4><i class="fas fa-microphone"></i> Animador<span class="badge-cotizar">A cotizar</span></h4><p>Animación profesional de pista.</p></div></div></div>
+                <div class="reveal reveal-left"><div class="include-item"><div class="include-img-container"><img class="include-img" loading="lazy" decoding="async" src="merchandising_store_1.webp" alt="Merch Store"></div><div class="include-content"><h4><i class="fas fa-shirt"></i> Merch Store<span class="badge-cotizar">A cotizar</span></h4><p>Estación de artículos personalizados (playeras, gorras, tazas) para que los invitados se lleven un recuerdo único.</p></div></div></div>
+                <div class="reveal "><div class="include-item"><div class="include-img-container is-video is-vcover"><video class="include-video" preload="none" muted loop playsinline webkit-playsinline poster="magazine_cover_booth_poster.webp"><source src="magazine_cover_booth.mp4" type="video/mp4"></video></div><div class="include-content"><h4><i class="fas fa-book-open"></i> Magazine Cover Photo Booth<span class="badge-cotizar">A cotizar</span><span class="badge-video"><i class="fas fa-play"></i> Video</span></h4><p>Cabina que convierte la foto de cada invitado en la portada de una revista al instante, con recuerdo impreso.</p></div></div></div>
             </div>
 
             <!-- ══ COTIZADOR DINÁMICO DE EXTRAS ══ -->
@@ -1579,5 +1599,44 @@
     renderCalculador();
     actualizarTotal();
     </script>
+<script>
+(function(){
+    function montaVideo(c, tit){
+        if (c.querySelector('iframe')) return;
+        var vId = c.getAttribute('data-video'); if (!vId) return;
+        var ini = c.getAttribute('data-inicio') ? Math.floor(parseFloat(c.getAttribute('data-inicio'))) : 0;
+        var ifr = document.createElement('iframe');
+        ifr.src = 'https://www.youtube.com/embed/' + vId + '?autoplay=1&mute=1&controls=0&showinfo=0&rel=0&playsinline=1&loop=1&playlist=' + vId + (ini ? '&start=' + ini : '');
+        ifr.title = tit;
+        ifr.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+        ifr.setAttribute('allowfullscreen', ''); ifr.style.border = '0';
+        c.appendChild(ifr);
+    }
+    function desmontaVideo(c){ var ifr = c.querySelector('iframe'); if (ifr) ifr.remove(); }
+    var cajas = Array.from(document.querySelectorAll('.is-short-video-box'));
+    cajas.forEach(function(c){
+        var vId = c.getAttribute('data-video'); if (!vId) return;
+        c.style.backgroundImage = 'url(https://i.ytimg.com/vi/' + vId + '/hqdefault.jpg)';
+        c.style.backgroundSize = 'cover'; c.style.backgroundPosition = 'center';
+    });
+    function cerca(c, m){ var r = c.getBoundingClientRect(); return r.top < window.innerHeight + m && r.bottom > -m; }
+    function centro(c){ var r = c.getBoundingClientRect(); return Math.abs((r.top + r.bottom)/2 - window.innerHeight/2); }
+    function titulo(c){ var t = c.parentElement.querySelector('h4'); return t ? t.textContent.trim() : 'Primavera Events Group'; }
+    function sincroniza(){
+        if (window.innerWidth <= 768) {
+            var elegido = null, mejor = Infinity;
+            cajas.forEach(function(c){ if (!cerca(c, 200)) return; var d = centro(c); if (d < mejor) { mejor = d; elegido = c; } });
+            cajas.forEach(function(c){ if (c === elegido) montaVideo(c, titulo(c)); else desmontaVideo(c); });
+            return;
+        }
+        cajas.forEach(function(c){ if (cerca(c, 500)) montaVideo(c, titulo(c)); else if (!cerca(c, 1500)) desmontaVideo(c); });
+    }
+    var pendiente = false;
+    function alDesplazar(){ if (pendiente) return; pendiente = true; requestAnimationFrame(function(){ sincroniza(); pendiente = false; }); }
+    sincroniza();
+    window.addEventListener('scroll', alDesplazar, { passive:true });
+    window.addEventListener('resize', alDesplazar, { passive:true });
+})();
+</script>
 </body>
 </html>
